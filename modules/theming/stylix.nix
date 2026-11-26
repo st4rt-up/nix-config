@@ -12,9 +12,13 @@
       };
 
       home.stylix.targets = {
-        qt.enable = true;
-        kde.enable = true;
-        gtk.enable = false;
+        qt.enable = false;
+        kde.enable = false;
+        gtk.enable = true;
+        tmux.enable = true;
+
+        # kitty.enable = false;
+        # labwc.enable = false;
 
         zen-browser = {
           enable = true;
@@ -23,7 +27,7 @@
 
         rofi.enable = false;
         mako.enable = false;
-        tmux.enable = false;
+        # tmux.enable = true;
         obsidian.enable = false;
 
         nixcord = {

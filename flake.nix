@@ -63,6 +63,9 @@
     stasis.url = "github:saltnpepper97/stasis/main";
     stasis.inputs.nixpkgs.follows = "nixpkgs";
 
+    noctalia.url = "github:noctalia-dev/noctalia";
+    noctalia.inputs.nixpkgs.follows = "nixpkgs";
+
     # scrolling wayland compositor
     # niri = {
     # url = "github:sodiboo/niri-flake";

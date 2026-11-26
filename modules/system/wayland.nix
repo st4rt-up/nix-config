@@ -1,5 +1,6 @@
 {
   modules.wayland.nixos = {pkgs, ...}: {
+    /*
     nixpkgs.overlays = [
       (final: prev: {
         xdg-desktop-portal-wlr = prev.xdg-desktop-portal-wlr.overrideAttrs (oldAttrs: {
@@ -11,6 +12,7 @@
         });
       })
     ];
+    */
 
     environment.systemPackages = with pkgs; [
       brightnessctl

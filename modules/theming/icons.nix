@@ -1,5 +1,5 @@
 {
-  modules.papirus-icons = {
+  modules.icons-papirus = {
     nixos = {pkgs, ...}: {
       environment.systemPackages = with pkgs; [
         papirus-icon-theme

@@ -18,6 +18,7 @@ in {
       networkmanager
       admin
       pipewire
+      serial
       adb
 
       # firefox
@@ -30,13 +31,6 @@ in {
       nixcord
       ms-teams
       signal
-      # signal-cli
-
-      # == games
-      steam
-      # minecraft-java
-      # minecraft-bedrock
-      osu-lazer
 
       # == secrets
       keepass
@@ -49,15 +43,20 @@ in {
       ssh-agent
 
       # == theming
-      rose-pine-cursor
+      cursor-rose-pine
+      fonts
       stylix
       stylix-fonts
       stylix-icons
       stylix-colours
       stylix-fuzzel
+      stylix-kitty
 
       # == home-manager config
       alacritty
+      kitty
+      foot
+
       fuzzel
       yazi
       okular

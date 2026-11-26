@@ -1,5 +1,5 @@
 {
-  modules.cargo.nixos = {pkgs, ...}: {
+  modules.rust-cargo.nixos = {pkgs, ...}: {
     environment.systemPackages = with pkgs; [
       rustup
 

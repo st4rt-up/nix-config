@@ -28,13 +28,18 @@ in {
       environment.systemPackages = with pkgs; [
         wmctrl
         xwayland-satellite
-        # nirimod # gui settings screen
         grim # screenshots
+
         brightnessctl
         libnotify
+        # nirimod # gui settings screen
 
+        # for default configuration
         fuzzel # application launcher, replace
         alacritty # terminal, replace
+
+        qalculate-qt # calculator
+        feh # image viewer
       ];
     };
   };

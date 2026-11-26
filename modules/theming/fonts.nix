@@ -1,57 +1,60 @@
 {
-  modules.fonts.nixos = {pkgs, ...}: {
-    fonts = {
-      enableDefaultPackages = true;
+  modules.fonts = {
+    home.fonts.fontconfig.enable = true;
+    nixos = {pkgs, ...}: {
+      fonts = {
+        enableDefaultPackages = true;
 
-      packages = with pkgs; [
-        #
-        dejavu_fonts
+        packages = with pkgs; [
+          #
+          dejavu_fonts
 
-        # nerd fonts
-        nerd-fonts.fira-code
-        nerd-fonts.fira-mono
-        nerd-fonts.im-writing
-        nerd-fonts.blex-mono
+          # nerd fonts
+          nerd-fonts.fira-code
+          nerd-fonts.fira-mono
+          nerd-fonts.im-writing
+          nerd-fonts.blex-mono
 
-        # sans serifs
-        atkinson-hyperlegible
-        atkinson-hyperlegible-next
-        atkinson-hyperlegible-mono
+          # sans serifs
+          atkinson-hyperlegible
+          atkinson-hyperlegible-next
+          atkinson-hyperlegible-mono
 
-        ia-writer-duospace
-        ia-writer-quattro
+          ia-writer-duospace
+          ia-writer-quattro
 
-        # serifs
-        lora
+          # serifs
+          lora
 
-        # other
-        noto-fonts-monochrome-emoji
-        noto-fonts-color-emoji
-        font-awesome
+          # other
+          noto-fonts-monochrome-emoji
+          noto-fonts-color-emoji
+          font-awesome
 
-        #jp
-        ipafont
-        kochi-substitute
-      ];
+          #jp
+          ipafont
+          kochi-substitute
+        ];
 
-      fontconfig = {
-        enable = true;
+        fontconfig = {
+          enable = true;
 
-        defaultFonts = {
-          monospace = [
-            "FiraCode Nerd Font"
-            "IPAGothic"
-          ];
+          defaultFonts = {
+            monospace = [
+              "FiraCode Nerd Font"
+              "IPAGothic"
+            ];
 
-          sansSerif = [
-            "FiraCode Nerd Font"
-            "IPAGothic"
-          ];
+            sansSerif = [
+              "FiraCode Nerd Font"
+              "IPAGothic"
+            ];
 
-          serif = [
-            "Lora"
-            "IPAPMincho"
-          ];
+            serif = [
+              "Lora"
+              "IPAPMincho"
+            ];
+          };
         };
       };
     };
